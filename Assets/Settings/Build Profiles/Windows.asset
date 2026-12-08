@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 15003, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Windows
+  m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.Build.Profile.BuildProfile
+  m_AssetVersion: 1
+  m_BuildTarget: 19
+  m_Subtarget: 2
+  m_PlatformId: 4e3c793746204150860bf175a9a41a05
+  m_PlatformBuildProfile:
+    rid: 7820856072768323651
+  m_OverrideGlobalSceneList: 1
+  m_Scenes:
+  - m_enabled: 1
+    m_path: Assets/Scenes/Menu.unity
+    m_guid: 9150eae3df684cd479233030a2bf861b
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 1.unity
+    m_guid: 91ce3fe30a07f4544b54a627259f4247
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 2.unity
+    m_guid: 59199b62f3271424dba079b6a68907ae
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 3.unity
+    m_guid: 415ed7bcc3436e2469daef0e20fdec39
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 4.unity
+    m_guid: a04160faeebbb6241b8aec7730a455f0
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 5.unity
+    m_guid: 98a8049aeb2e3864eac6e1f2726a8921
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 6.unity
+    m_guid: a9fbf91ee6212694b8f6e6a3eef69719
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 7.unity
+    m_guid: 28bc88c52ee38ae4bb2437bc59ed74fa
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 8.unity
+    m_guid: 4bb59724c30059943a16c5b04edd804d
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 9.unity
+    m_guid: 3ce5324834f2ddb429497630c387b778
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 10.unity
+    m_guid: 931af430fe648ed448b9f8f0ddadff6f
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 11.unity
+    m_guid: 04ffc8af3fe7cfb41a087adf7dd8a422
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 12.unity
+    m_guid: 62713089bd9002941b68ed908a34e563
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 13.unity
+    m_guid: db769caf8bce58548a960c542744006b
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 14.unity
+    m_guid: 933de9c802f929e4d8a2182c78bbeb51
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 15.unity
+    m_guid: a6f84a34ca14f6141a9c181bc3409f4b
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 16.unity
+    m_guid: 799064af35243124191cdfd72878efa4
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 17.unity
+    m_guid: e8894d278b5cf1d4aacb53d55dfb355a
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 18.unity
+    m_guid: 64d63fee5693f904aa46bb01270e13e9
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 19.unity
+    m_guid: 8f255cf9d3408ea43bb8d1aa844b7ac5
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 20.unity
+    m_guid: 65988e4d517be3b4fb1632aa07e9da89
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 21.unity
+    m_guid: e8fdc0d7f5e335a4bac3b0d0c66fcb99
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 22.unity
+    m_guid: d82772215a7c4ff4285a2be175bc33d3
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 23.unity
+    m_guid: 0cf9eccac98d59c489af5d1b433f0623
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 24.unity
+    m_guid: 181afcb17c0b1c64ba5be5623453fd8d
+  - m_enabled: 1
+    m_path: Assets/Scenes/level 25.unity
+    m_guid: 9320adbaea2b6794f9bc46ba59534cfc
+  - m_enabled: 1
+    m_path: Assets/Scenes/Level select.unity
+    m_guid: d90e9924ae8d7dc4dbc28ad0c387a722
+  m_HasScriptingDefines: 0
+  m_ScriptingDefines: []
+  m_PlayerSettingsYaml:
+    m_Settings: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 7820856072768323651
+      type: {class: WindowsPlatformSettings, ns: UnityEditor.WindowsStandalone, asm: UnityEditor.WindowsStandalone.Extensions}
+      data:
+        m_Development: 0
+        m_ConnectProfiler: 0
+        m_BuildWithDeepProfilingSupport: 0
+        m_AllowDebugging: 0
+        m_WaitForManagedDebugger: 0
+        m_ManagedDebuggerFixedPort: 0
+        m_ExplicitNullChecks: 0
+        m_ExplicitDivideByZeroChecks: 0
+        m_ExplicitArrayBoundsChecks: 0
+        m_CompressionType: 0
+        m_InstallInBuildFolder: 0
+        m_InsightsSettingsContainer:
+          m_BuildProfileEngineDiagnosticsState: 2
+        m_AdaptivePerformanceEnabled: 0
+        m_WindowsBuildAndRunDeployTarget: 0
+        m_Architecture: 0
+        m_CreateSolution: 0
+        m_CopyPDBFiles: 0
+        m_WindowsDevicePortalAddress: 
+        m_WindowsDevicePortalUsername: 
